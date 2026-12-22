@@ -1,4 +1,4 @@
-{% set version = "3.8.11" %}
+{% set version = "3.8.12" %}
 
 package:
   name: libarchive-split
@@ -6,11 +6,11 @@ package:
 
 source:
   url: https://github.com/libarchive/libarchive/archive/v{{ version }}.tar.gz
-  sha256: 6e9560b2e0659ff688c5efb7717a68bb06b28ef65a69addcd6c424eaf9c319b1
+  sha256: 445790cf82c9faf44e7c812deb95ae2e3ea52eac4ee1f7e3eef54b641422cabd
   patches:
     - patches/0001-Add-lib-to-CMAKE_FIND_LIBRARY_PREFIXES-for-lzma.patch
 
-{% set build = 2 %}
+{% set build = 0 %}
 {% if license_family == 'gpl' %}
     {% set build = build + 100 %}
 {% endif %}
